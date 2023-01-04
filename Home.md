@@ -10,4 +10,4 @@ A simple developer command line to extract string table from native dlls. So str
        Specifies drive, directory and file name to a dll file
 
 
-
+**EXAMPLE**
