@@ -12,7 +12,7 @@ A simple developer [command line tool](https://en.wikipedia.org/wiki/Command-lin
 
 **EXAMPLE**
 
-The following example walks through the steps to search "Pin To Task" id in the Windows shell dll.
+The following example walks through the steps to search "Pin To Taskbar" id in the Windows shell dll.
 
 1. open command prompt at a working directory
 
@@ -36,3 +36,21 @@ use
 to verify a csv file is created in current directory.
 
 ![image](https://user-images.githubusercontent.com/1483954/210476025-8b39c0a8-5d3d-4730-8296-593aa60758e6.png)
+
+
+4. Use 'Visual Studio Code' as the editor to search for "Pin To Taskbar"
+
+`code shell32.csv`
+
+![image](https://user-images.githubusercontent.com/1483954/210476301-0d02fe3c-5ed6-4f5b-a457-a703f31702f4.png)
+
+
+Search "Pin to tas"
+
+![image](https://user-images.githubusercontent.com/1483954/210476369-b1a40e81-9c3f-4cdb-8506-7ae2cbb457bc.png)
+
+reveals that the string is located with id 5386 decimal.
+
+
+
+
