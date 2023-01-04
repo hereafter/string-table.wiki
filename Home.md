@@ -50,6 +50,35 @@ Search "Pin to tas"
 ![image](https://user-images.githubusercontent.com/1483954/210476369-b1a40e81-9c3f-4cdb-8506-7ae2cbb457bc.png)
 
 reveals that the string is located with id 5386 decimal.
+You may use "Notepad" to do the job as well.
+
+
+5. Import csv into Excel
+
+Create a blank excel sheet
+Goto "Data" Tab Use command "From Text/CSV"
+
+![image](https://user-images.githubusercontent.com/1483954/210476688-80c34ff7-9a8d-4346-9f67-b3aa534486af.png)
+
+Browse to the file shell32.csv to import csv into an spreadsheet.
+Choose delimiter to be "Custom"  the text encoding is 65001 UTF8
+
+![image](https://user-images.githubusercontent.com/1483954/210476823-1255ed71-54da-401b-bc72-2ca0999748e6.png)
+
+
+Hit "Load"
+
+You may process the strings inside excel
+
+![image](https://user-images.githubusercontent.com/1483954/210476875-5a9760a2-d3de-4cf6-862a-08d5e52179c7.png)
+
+
+
+
+
+
+
+
 
 
 
