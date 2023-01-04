@@ -70,7 +70,8 @@ Hit "Load"
 
 You may process the strings inside excel
 
-![image](https://user-images.githubusercontent.com/1483954/210476875-5a9760a2-d3de-4cf6-862a-08d5e52179c7.png)
+![image](https://user-images.githubusercontent.com/1483954/210477107-2cf84b02-9028-4b5e-a56c-94bec868fe19.png)
+
 
 
 
